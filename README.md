@@ -67,7 +67,8 @@ A magic tee is normally characterised by two quantities:
 
 ## Observation (Measurement of isolation between E and H arms)
 
-*(Include your own table relevant to the experiment.)*
+<img width="1600" height="1488" alt="image" src="https://github.com/user-attachments/assets/7818d41a-0d7a-48a0-b65f-00bfc81488eb" />
+
 
 ## Precautions
 
@@ -77,4 +78,4 @@ A magic tee is normally characterised by two quantities:
 
 ## Conclusion
 
-*(Write your own.)*
+<img width="1600" height="767" alt="image" src="https://github.com/user-attachments/assets/6de4e7e8-d6f7-498e-9b90-68f106033377" />
